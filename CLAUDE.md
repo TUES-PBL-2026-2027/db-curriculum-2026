@@ -51,6 +51,8 @@ When the student asks about a topic, read that lesson's `THEORY.md` first.
 | Aggregation (`COUNT`/`SUM`/`AVG`/`MIN`/`MAX`), `GROUP BY`, `HAVING` vs `WHERE`, aggregates and `NULL`, the inflated `SUM` | `07-querying-aggregation/THEORY.md` |
 | Subqueries (scalar/set/derived table), `EXISTS`/`NOT EXISTS`, the **`NOT IN` + `NULL` trap**, set operations (`UNION`/`INTERSECT`/`EXCEPT`), CTEs (`WITH`, `WITH RECURSIVE`) | `08-querying-subqueries-ctes/THEORY.md` |
 | Views & materialized views (`REFRESH`), window functions (`OVER`, `PARTITION BY`), ranking (`ROW_NUMBER`/`RANK`/`DENSE_RANK`), running totals, `LAG`/`LEAD` | `09-querying-views-window-functions/THEORY.md` |
+| Transactions (`BEGIN`/`COMMIT`/`ROLLBACK`), autocommit, ACID, the aborted-transaction state (`25P02`), `UPDATE 0` vs errors, savepoints, `ON_ERROR_ROLLBACK`, identity gaps, `now()` vs `clock_timestamp()`, transactional DDL, transaction boundaries | `10-transactions-acid-boundaries/THEORY.md` |
+| Concurrency and interleavings, MVCC (`xmin`/`xmax`, snapshots), isolation levels and anomalies (lost update, write skew), `SELECT … FOR UPDATE` / `SKIP LOCKED`, compare-and-set, `SERIALIZABLE` (`40001`), row locks and blocking (`pg_stat_activity`, `pg_blocking_pids`), deadlocks (`40P01`), `lock_timeout`, retries and backoff | `11-transactions-concurrency/THEORY.md` |
 | How to run the database, Docker, `psql`, resetting a lesson | repo `README.md` and `docker/README.md` |
 
 If a topic spans several lessons (e.g. `NULL` shows up again in joins, aggregates, and the `NOT IN` trap), start at the earliest lesson that introduces it and connect it forward — the course is one continuous story built on a single evolving game-storefront database.

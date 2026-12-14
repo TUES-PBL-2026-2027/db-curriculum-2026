@@ -17,7 +17,7 @@ Each lesson adds to this *same* database. You will watch a realistic schema **gr
 
 ## What's in a lesson
 
-There is **one folder per lesson**, numbered in the order we teach them. Each folder contains three files:
+There is **one folder per lesson**, numbered in the order we teach them. Each folder contains four files:
 
 | File | What it is |
 |------|------------|
@@ -114,7 +114,7 @@ A confident wrong prediction teaches you more than a lucky right answer. Resist 
 
 ## The course map
 
-Lessons are released as we reach them. **Lessons 01–09 are available now**; the rest will appear through the year.
+Lessons are released as we reach them. **Lessons 01–11 are available now**; the rest will appear through the year.
 
 | # | Lesson | You'll learn |
 |---|--------|--------------|
@@ -127,7 +127,9 @@ Lessons are released as we reach them. **Lessons 01–09 are available now**; th
 | 07 | `07-querying-aggregation` | `COUNT`/`SUM`/`AVG`; `GROUP BY`; `HAVING`; aggregates and `NULL` |
 | 08 | `08-querying-subqueries-ctes` | Subqueries; `EXISTS`; the `NOT IN` + `NULL` trap; set operations; CTEs |
 | 09 | `09-querying-views-window-functions` | Views & materialized views; window functions; ranking within groups |
-| 10–23 | *(coming later)* | Transactions & concurrency, databases in applications, internals & performance, database-side programming, operations, and a final integration project |
+| 10 | `10-transactions-acid-boundaries` | Transactions (`BEGIN`/`COMMIT`/`ROLLBACK`); ACID; aborted transactions; savepoints; transaction boundaries |
+| 11 | `11-transactions-concurrency` | Concurrency; MVCC; isolation levels & anomalies; row locks; deadlocks; retries |
+| 12–23 | *(coming later)* | Databases in applications, internals & performance, database-side programming, operations, and a final integration project |
 
 ---
 
